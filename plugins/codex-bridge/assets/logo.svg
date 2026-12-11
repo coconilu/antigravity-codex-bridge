@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 12% margin, transparent background, high contrast dual-engine bridge icon -->
+  <defs>
+    <linearGradient id="geminiNode" x1="32" y1="88" x2="104" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="codexNode" x1="152" y1="88" x2="224" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bidirectional bridge arcs -->
+  <path d="M84 96 C112 58, 144 58, 172 96" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M164 78 L174 98 L154 96" stroke="#3B82F6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M172 160 C144 198, 112 198, 84 160" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+  <path d="M92 178 L82 158 L102 160" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Left Node: Gemini (Blue/Indigo four-point star) -->
+  <circle cx="64" cy="128" r="34" fill="url(#geminiNode)" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M64 106 C66 119, 73 126, 86 128 C73 130, 66 137, 64 150 C62 137, 55 130, 42 128 C55 126, 62 119, 64 106 Z" fill="#FFFFFF"/>
+
+  <!-- Right Node: Codex CLI (Emerald terminal prompt >_) -->
+  <circle cx="192" cy="128" r="34" fill="url(#codexNode)" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M178 118 L190 128 L178 138" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194 138 H206" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</svg>

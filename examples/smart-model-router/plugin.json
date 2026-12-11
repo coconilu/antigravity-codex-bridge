@@ -1,0 +1,12 @@
+{
+  "name": "smart-model-router",
+  "displayName": "Smart Model Router (智能模型分流)",
+  "version": "1.1.0",
+  "description": "按任务复杂度分层路由：极小/机械任务委派轻量 Flash/Flash-Lite 子代理，常规开发优先配合 Codex Bridge（或回退 Flash），高复杂度架构与疑难 Bug 主动借调旗舰 Pro (Carbon) 子代理。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我通读并分析当前项目的整体架构与可优化点",
+    "把这些零碎文档和日志按规则批量提取整理成表格",
+    "针对这个复杂架构/疑难 Bug 借调高阶 Pro 模型做深度诊断"
+  ]
+}

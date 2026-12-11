@@ -1,0 +1,14 @@
+{
+  "name": "codex-bridge",
+  "displayName": "Codex Bridge (Codex 双剑合璧)",
+  "version": "1.1.0",
+  "description": "零常驻 MCP 开销的 Antigravity 原生插件：通过本机 Codex CLI (codex exec / codex review) 委派常规编码、多文件重构与独立交叉 Code Review，附 Windows 沙箱实战避坑规范。",
+  "homepage": "https://github.com/coconilu/antigravity-codex-bridge",
+  "repository": "https://github.com/coconilu/antigravity-codex-bridge",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "调用本地 Codex 帮我实现或重构这个功能模块",
+    "用 Codex 对当前未提交的代码改动做一次交叉 Code Review",
+    "让 Codex 只读扫描这个仓库并总结核心实现逻辑"
+  ]
+}
