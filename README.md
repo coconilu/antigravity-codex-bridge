@@ -1,5 +1,7 @@
 # antigravity-codex-bridge
 
+简体中文 | [English](./README.en.md)
+
 在 **Google Antigravity** 中直接调用本机 **OpenAI Codex CLI (`codex`)** 的原生插件，零常驻 MCP Token 开销，支持在 Antigravity 面板中独立启停，用于将常规代码编写、多文件重构与独立交叉 Code Review 委派给本地 Codex，并附带经实战验证的 **Windows 沙箱避坑指南**。
 
 仓库同时在 `examples/smart-model-router/` 中附带一份可选的复杂度分层路由规则示例（极小任务走 `flash` / 常规编码走 `codex` / 复杂攻坚主动借调 `pro`）。
