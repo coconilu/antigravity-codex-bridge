@@ -14,5 +14,5 @@ The user explicitly authorizes and instructs dynamic `Model` tier selection when
      - If `codex-bridge` is disabled, delegate well-specified multi-file mechanical execution to `self` / `run_workflow` with `Model: "flash"`.
 
 4. **L3 · High-Complexity Bottlenecks (`Model: "pro"` Escalation)**:
-   - **Important Tier Rule**: `Gemini 4 Neon` (including `Neon High`), `Gemini 4 Argon`, and `Gemini 4 Hydrogen` are **not** top-tier Carbon. Only skip `"pro"` escalation if the current main model is already `Gemini 4 Carbon`.
+   - **Important Tier Rule**: `Gemini 4 Neon` (including `Neon High`), `Gemini Helium`, and `Gemini 4 Hydrogen` are **not** top-tier Carbon. Only skip `"pro"` escalation if the current main model is already `Gemini 4 Carbon`.
    - Whenever a task requires deep architectural trade-offs, cross-system design, high-craft UI/visual redesign specs, subtle concurrency/security/performance root-cause analysis, or remains unresolved after **1 failed attempt** by the main model or Codex → proactively delegate diagnosis or design to `self` with `Model: "pro"`, then hand the verified plan back to L2 (`codex` or `flash`) for implementation.
